@@ -42,10 +42,10 @@ Fundação Bradesco – Microsoft Excel 2016, do básico ao avançado (2025)
 SENAT – Serviço Nacional de Aprendizagem do Transporte (2025, 30h)
 Educaville – Curso Profissionalizante Primeiro Emprego (2021)
 ---
-📊 Estatísticas do GitHub
+## 📊 GitHub
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabrieljb14&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrieljb14&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas"/>
+  <img src="https://img.shields.io/github/followers/Gabrieljb14?style=for-the-badge&logo=github&label=Seguidores" alt="Seguidores"/>
 </p>
 ---
 🤝 Vamos conversar?
