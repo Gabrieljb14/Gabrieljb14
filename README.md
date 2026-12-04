@@ -45,8 +45,8 @@
 | `projeto_desweb_totem` | Projeto de totem desenvolvido na disciplina de Desenvolvimento Web | Vue |
 | `CaptchaColor` | Captcha baseado em cores | HTML |
 | `BDD_INDUSTRIA` | Trabalho colaborativo de Banco de Dados | SQL / Banco de Dados |
-| Projeto Financeiro | Aplicação financeira utilizando conhecimentos de POO | Python |
-| Projeto de Gestão de Pessoas | Sistema de gestão de pessoas utilizando Django | Python / Django |
+| `Projeto Financeiro` | Aplicação financeira utilizando conhecimentos de POO | Python |
+| `Projeto de Gestão de Pessoas` | Sistema de gestão de pessoas utilizando Django | Python / Django |
 
 ---
 
